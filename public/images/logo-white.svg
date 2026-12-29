@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" fill="none">
+  <defs>
+    <linearGradient id="logo-w-blue-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#1a6dff" />
+    </linearGradient>
+    <linearGradient id="logo-w-gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#eab308" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon Mark -->
+  <rect x="8" y="10" width="60" height="60" rx="16" fill="url(#logo-w-blue-grad)" />
+  <path d="M38 22 L42 34 L54 38 L42 42 L38 54 L34 42 L22 38 L34 34 Z" fill="url(#logo-w-gold-grad)" />
+  <circle cx="38" cy="38" r="3" fill="#ffffff" />
+
+  <!-- Typography: LOGO -->
+  <text x="82" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="34" letter-spacing="1.5" fill="#ffffff">LOGO</text>
+  <text x="84" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="9" letter-spacing="2.5" fill="#facc15">CLEANING SOLUTIONS</text>
+</svg>
+
